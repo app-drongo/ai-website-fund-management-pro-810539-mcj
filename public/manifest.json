@@ -1,0 +1,16 @@
+{
+  "name": "Fund Management Pro",
+  "short_name": "Fund Management Pro",
+  "description": "Fund Management Pro - AI Generated Website",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
